@@ -1,7 +1,7 @@
 [versions]
 android = "9.5.3"
 devtools = "2.3.15"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 
 lifecycleRuntime = "2.11.1"
 androidxNavigation = "2.10.2"
