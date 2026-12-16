@@ -8,7 +8,7 @@ androidxNavigation = "2.10.2"
 roomVersion = "2.8.5"
 appcompat = "1.8.0"
 constraintlayout = "2.2.2"
-androidxcore = "1.19.1"
+androidxcore = "1.20.0"
 material3 = "1.5.0"
 
 [plugins]
